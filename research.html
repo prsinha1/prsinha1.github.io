@@ -60,9 +60,9 @@
         <h2 id="optimization-title">Adaptive data selection and distributed optimization</h2>
         <p>I study how learning systems should select data and coordinate across a network when useful information changes across time, nodes, and model states.</p>
         <article class="project" id="distributed-inverse">
-          <h3>Adaptive Consensus for Distributed Inverse Problems with Heterogeneous Observability</h3>
-          <p class="project-status">Preprint in preparation</p>
-          <p>I develop a decentralized Consensus ADMM method for networks whose nodes have heterogeneous observability. Edge weights and coordinate wise masks encode which information is reliable at each node, so consensus is enforced only on coordinates for which nodes possess useful information. I use multiplicative weight updates to adapt these masks with regret guarantees, producing communication patterns that approach the best fixed consensus structure in hindsight.</p>
+          <h3>Coefficient-Specific Communication Trees for Consensus ADMM in Decentralized Imaging</h3>
+          <p class="project-status">Preprint with Eric de Sturler, 2026. <a href="https://arxiv.org/abs/2612.24824">arXiv:2612.24824</a></p>
+          <p>When sensors view a scene from different angles, each may measure a different part of its Fourier spectrum. Using one communication tree for all coefficients can force neighboring sensors to exchange information by a long detour. We design a separate tree for each coefficient so that estimates follow shortest paths from the sensor that measured it. For separable quadratic reconstruction with one measuring sensor per coefficient, we prove that these trees, with suitable penalties and relaxation, minimize the number of real values transmitted within our consensus ADMM protocol. In 300 radar imaging simulations, our method reduced communication by about half on average compared with shared graphs using a single tuned penalty.</p>
         </article>
         <article class="project" id="dynamic-coreset">
           <h3>Dynamic Coreset Selection for Large Scale Machine Learning</h3>
