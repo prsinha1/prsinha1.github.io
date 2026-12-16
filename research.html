@@ -38,21 +38,22 @@
           <h3>Collapse and Recovery in Clustered Federated Learning</h3>
           <p class="project-status">Accepted workshop paper, DynaFront 2 at NeurIPS 2026</p>
           <p>I study initialization induced cluster collapse by treating cluster models as the state of a controlled dynamical system and client routing as the control input. In a two group linear model, I characterize a starvation basin and derive finite horizon recovery conditions based on persistent selective exposure. Client side blocked EXP3 controllers recover distinct specialists in linear and Gaussian mixture settings, while transformed FEMNIST experiments identify a coordination limit for slower neural specialization.</p>
-          <p><a href="publications.html#dynafront2026">View publication entry</a>.</p>
+          <p><a href="https://arxiv.org/abs/2610.28565">arXiv:2610.28565</a> · <a href="https://openreview.net/forum?id=378iQJd5UU">OpenReview</a> · <a href="publications.html#dynafront2026">Publication entry</a></p>
         </article>
       </section>
       <section class="research-theme" id="representations" aria-labelledby="representations-title">
         <h2 id="representations-title">Generative models and longitudinal representations</h2>
         <p>I study what structure generative models preserve and whether their internal representations can separate meaningful temporal change from persistent individual variation.</p>
         <article class="project" id="longitudinal-representations">
-          <h3>Longitudinal Representation Learning with Diffusion Models</h3>
+          <h3>Registration-Free Longitudinal Change Detection via Diffusion Scale-Spaces and Optimal Transport</h3>
           <p class="project-status">Ongoing research</p>
-          <p>I study whether pretrained diffusion models encode structured temporal change in a form that can be separated from subject specific variation. Differences between baseline and follow up diffusion activations are analyzed using Recursive Feature Machines and Average Gradient Outer Product geometry. The objective is to extract low dimensional change coordinates for sequential monitoring with empirically calibrated false alarm control.</p>
+          <p>How can we detect structural change across visits without first aligning the images? I am developing a sequential detector that uses persistent homology to summarize connected regions and holes in diffusion feature maps at several noise levels. I measure change across visits using Wasserstein distances between the resulting persistence diagrams.</p>
+          <p>In an earlier supervised study, we applied cumulative sum monitoring to Recursive Feature Machine projections of denoiser activations. On eight simulated subjects held out for evaluation, this reduced mean capped detection delay from 11.02 to 9.01 visits and the rate of false alarms before onset from 5.5% to 2.0% compared with monitoring raw image differences.</p>
         </article>
         <article class="project" id="rare-event-fidelity">
-          <h3>Rare Event Fidelity in Diffusion Models</h3>
-          <p class="project-status">Accepted poster abstract, NYSDS 2026</p>
-          <p>I study when rare or low probability structure is preserved or lost during diffusion learning and reverse sampling. The objective is to identify and improve failures in representing parts of a distribution that occur infrequently but remain important.</p>
+          <h3>Rare Features in Diffusion Models</h3>
+          <p class="project-status">Ongoing research · Related poster abstract accepted at NYSDS 2026</p>
+          <p>Are the noise levels at which rare features are easiest to detect also the ones at which we can most effectively control their generation? I use the leading eigenvectors of a classifier’s average gradient outer product (AGOP) to identify directions to which the classifier is most sensitive. I then study how perturbations along those directions propagate through the denoiser and affect variation among samples with the rare feature.</p>
           <p><a href="publications.html#nysds2026">View publication entry</a>.</p>
         </article>
       </section>
